@@ -1,0 +1,55 @@
+.contact{
+
+background:#f5f5f7;
+
+text-align:center;
+
+}
+
+.contact p{
+
+max-width:700px;
+
+margin:auto;
+
+margin-bottom:50px;
+
+}
+
+.contact-box{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:30px;
+
+}
+
+.contact-box div{
+
+background:white;
+
+padding:40px;
+
+border-radius:18px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.05);
+
+}
+
+.contact-box svg{
+
+font-size:35px;
+
+color:#0071e3;
+
+margin-bottom:20px;
+
+}
+
+.contact-box h3{
+
+margin-bottom:10px;
+
+}

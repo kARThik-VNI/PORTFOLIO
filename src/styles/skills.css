@@ -1,0 +1,46 @@
+.skills{
+background:#f5f5f7;
+}
+
+.skills h2{
+text-align:center;
+margin-bottom:50px;
+}
+
+.skills-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+
+gap:20px;
+
+}
+
+.skill-card{
+
+background:white;
+
+padding:25px;
+
+text-align:center;
+
+border-radius:15px;
+
+font-size:18px;
+
+font-weight:600;
+
+box-shadow:0 8px 20px rgba(0,0,0,.05);
+
+transition:.3s;
+
+}
+
+.skill-card:hover{
+
+border:2px solid #0071e3;
+
+color:#0071e3;
+
+}
